@@ -19,7 +19,7 @@
   <img src="docs/apercu-clair.png" alt="Carte du schéma : chaque carré est une colonne, rouge si aucune migration ne la crée" width="850">
 </picture>
 
-[Application de bureau](https://github.com/mazy06/entity-schema-comparator/releases/tag/desktop-1.0.0) · [Code signing policy](CODE_SIGNING.md)
+[Application de bureau](https://github.com/mazy06/entity-schema-comparator/releases/tag/desktop-1.1.0) · [Code signing policy](CODE_SIGNING.md)
 
 </div>
 
