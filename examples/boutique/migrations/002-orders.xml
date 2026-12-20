@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog">
+    <changeSet id="002" author="alice">
+        <createTable tableName="orders">
+            <column name="id" type="bigint" autoIncrement="true"><constraints primaryKey="true"/></column>
+            <column name="customer_id" type="bigint"><constraints nullable="false"/></column>
+            <column name="status" type="varchar(20)"><constraints nullable="false"/></column>
+            <column name="total" type="decimal(12,2)"/>
+            <column name="created_at" type="timestamp"/>
+        </createTable>
+        <sql>ALTER TABLE orders ADD CONSTRAINT orders_status_check CHECK (status IN ('PENDING', 'PAID', 'SHIPPED'));</sql>
+        <createTable tableName="order_line">
+            <column name="id" type="bigint" autoIncrement="true"><constraints primaryKey="true"/></column>
+            <column name="order_id" type="bigint"><constraints nullable="false"/></column>
+            <column name="product_name" type="varchar(255)"/>
+            <column name="quantity" type="int"/>
+            <column name="discount" type="varchar(10)"/>
+        </createTable>
+    </changeSet>
+</databaseChangeLog>
